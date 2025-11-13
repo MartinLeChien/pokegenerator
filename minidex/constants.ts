@@ -1,0 +1,20 @@
+export const POKEMON_TYPE_COLORS: { [key: string]: string } = {
+  Normal: 'bg-gray-400',
+  Feu: 'bg-orange-500',
+  Eau: 'bg-blue-500',
+  Plante: 'bg-green-500',
+  Électrik: 'bg-yellow-400',
+  Glace: 'bg-cyan-300',
+  Combat: 'bg-red-700',
+  Poison: 'bg-purple-600',
+  Sol: 'bg-yellow-600',
+  Vol: 'bg-indigo-400',
+  Psy: 'bg-pink-500',
+  Insecte: 'bg-lime-500',
+  Roche: 'bg-yellow-700',
+  Spectre: 'bg-indigo-800',
+  Dragon: 'bg-indigo-600',
+  Acier: 'bg-gray-500',
+  Fée: 'bg-pink-300',
+  Ténèbres: 'bg-gray-800', // API uses french names, mapping from README
+};
